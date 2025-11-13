@@ -7,4 +7,7 @@ add_executable(Rubik_s_cube_solver main.cpp
         models/GenericCube.cpp
         models/GenericCube.h
         "models/Pattern Database/PatternDatabase.h"
+        models/RubicCube1Darray.cpp
+        models/RubicCube3Darray.cpp
+        models/RubicCubebitboard.cpp
 )
