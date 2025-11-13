@@ -1,0 +1,1 @@
+This is the Rubik cube solver project that solve the unsolve rubic cube.
