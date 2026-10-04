@@ -1,0 +1,41 @@
+# CMake build output
+/build/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Compiled binaries and object files
+*.exe
+*.out
+*.obj
+*.o
+*.a
+*.lib
+*.dll
+*.pdb
+
+# IDE metadata
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries/
+.vscode/
+
+# Python virtual environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Runtime and debugger logs
+*.log
+replay_pid*.log
+
+# Generated pattern-database binaries
+*.pdbin
+*.pattern
+*.db

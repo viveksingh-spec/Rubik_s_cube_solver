@@ -1,0 +1,3 @@
+D:/Rubic Cube/Rubik's cube solver/build/CMakeFiles/cube.dir
+D:/Rubic Cube/Rubik's cube solver/build/CMakeFiles/edit_cache.dir
+D:/Rubic Cube/Rubik's cube solver/build/CMakeFiles/rebuild_cache.dir
